@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OSTA INTERIOR DESIGNS - Premium furniture in Kasarani, Nairobi. Sofas, Dining Tables, Beds, Coffee Tables. Order via WhatsApp +254 743 524 442">
+    <title>OSTA INTERIOR DESIGNS - Premium Furniture | Kasarani, Nairobi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Announcement Strip -->
+    <div class="announcement">
+        <p>Premium Furniture • Kasarani, Nairobi • Order via WhatsApp</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>OSTA INTERIOR DESIGNS</h1>
+                </div>
+                <nav class="nav" id="nav">
+                    <a href="#sofas" class="nav-link">Sofas</a>
+                    <a href="#dining" class="nav-link">Dining</a>
+                    <a href="#coffee" class="nav-link">Coffee Tables</a>
+                    <a href="#beds" class="nav-link">Beds</a>
+                    <a href="#reviews" class="nav-link">Reviews</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <a href="https://wa.me/254743524442?text=Hi%20OSTA%20INTERIOR%20DESIGNS,%20I'm%20interested%20in%20your%20furniture%20collection.%20Please%20share%20more%20details." target="_blank" class="btn btn-whatsapp-header">
+                    WhatsApp Order
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="images/banner.jpeg" alt="OSTA Interior Designs Premium Furniture" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Elevate Your Home With Premium, Modern Furniture</h2>
+                <p class="hero-subtitle">Sofas • Dining • Beds • Coffee Tables — Crafted for comfort & style in Nairobi.</p>
+                <div class="hero-cta">
+                    <a href="https://wa.me/254743524442?text=Hi%20OSTA%20INTERIOR%20DESIGNS,%20I'd%20like%20to%20place%20an%20order.%20Please%20assist." target="_blank" class="btn btn-primary">Order on WhatsApp</a>
+                    <a href="#products" class="btn btn-secondary">Browse Collection</a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item">
+                        <span class="trust-icon">🚚</span>
+                        <span>Fast Nairobi Delivery</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">✨</span>
+                        <span>Quality Finish</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">🎨</span>
+                        <span>Custom Options</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">⭐</span>
+                        <span>Trusted by Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="category-filter" id="categoryFilter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="sofa">Sofa Sets</button>
+                <button class="filter-btn" data-category="dining">Dining Tables</button>
+                <button class="filter-btn" data-category="coffee">Coffee Tables</button>
+                <button class="filter-btn" data-category="bed">Beds</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Premium Collection</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Request More Designs -->
+    <section class="request-more">
+        <div class="container">
+            <div class="request-more-content">
+                <h2>Want to See More Designs?</h2>
+                <p>We have an extensive catalog with more options. Request our full catalog on WhatsApp and get personalized recommendations.</p>
+                <a href="https://wa.me/254743524442?text=Hi%20OSTA,%20please%20share%20more%20designs%20(sofas/beds/dining/coffee%20tables)." target="_blank" class="btn btn-primary">Request Catalog on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Carousel -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="reviews-carousel-wrapper">
+                <div class="reviews-carousel" id="reviewsCarousel">
+                    <div class="review-slide">
+                        <img src="images/review1.jpeg" alt="Client Review 1" class="review-image">
+                    </div>
+                    <div class="review-slide">
+                        <img src="images/review2.jpeg" alt="Client Review 2" class="review-image">
+                    </div>
+                    <div class="review-slide">
+                        <img src="images/review3.jpeg" alt="Client Review 3" class="review-image">
+                    </div>
+                    <div class="review-slide">
+                        <img src="images/review4.jpeg" alt="Client Review 4" class="review-image">
+                    </div>
+                </div>
+                <div class="carousel-dots" id="carouselDots"></div>
+                <button class="carousel-nav carousel-prev" id="carouselPrev" aria-label="Previous review">‹</button>
+                <button class="carousel-nav carousel-next" id="carouselNext" aria-label="Next review">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose OSTA -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose OSTA INTERIOR DESIGNS</h2>
+            <div class="why-choose-grid">
+                <div class="why-choose-card">
+                    <div class="why-icon">✨</div>
+                    <h3>Premium Finish</h3>
+                    <p>Every piece is crafted with attention to detail, using quality materials and superior finishing techniques.</p>
+                </div>
+                <div class="why-choose-card">
+                    <div class="why-icon">🛋️</div>
+                    <h3>Comfort First</h3>
+                    <p>Designed for both style and comfort. Experience luxury that supports your daily living.</p>
+                </div>
+                <div class="why-choose-card">
+                    <div class="why-icon">🚚</div>
+                    <h3>Reliable Delivery</h3>
+                    <p>Fast and secure delivery across Nairobi. We handle everything with care.</p>
+                </div>
+                <div class="why-choose-card">
+                    <div class="why-icon">🤝</div>
+                    <h3>After-Sales Support</h3>
+                    <p>We stand behind our products. Get ongoing support and maintenance advice.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <h3>WhatsApp / Call</h3>
+                            <a href="https://wa.me/254743524442" target="_blank">+254 743 524 442</a>
+                            <a href="tel:+254743524442">0743 524442</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:info@ostafurniture.co.ke">info@ostafurniture.co.ke</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Kasarani, Nairobi, Kenya</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://www.tiktok.com/@ostafurniture" target="_blank" class="social-link">TikTok</a>
+                            <a href="https://web.facebook.com/profile.php?id=100094593426209" target="_blank" class="social-link">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <h3>Ready to Order?</h3>
+                    <p>Place your order via WhatsApp and get personalized service</p>
+                    <a href="https://wa.me/254743524442?text=Hi%20OSTA%20INTERIOR%20DESIGNS,%20I'd%20like%20to%20place%20an%20order.%20Please%20assist." target="_blank" class="btn btn-primary btn-large">Order on WhatsApp Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 OSTA INTERIOR DESIGNS. All rights reserved. | Kasarani, Nairobi, Kenya</p>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button (Mobile) -->
+    <a href="https://wa.me/254743524442?text=Hi%20OSTA%20INTERIOR%20DESIGNS,%20I'm%20interested%20in%20your%20furniture.%20Please%20assist." target="_blank" class="whatsapp-sticky" id="whatsappSticky">
+        <span class="whatsapp-icon">💬</span>
+        <span class="whatsapp-text">WhatsApp Order</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
